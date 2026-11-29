@@ -46,5 +46,6 @@ In rough order of when they were made.
 - **Tchoukaillon** (`tchouka/`): pi in a sowing game. Pits squared over seeds tends to pi (3.141047 at 100 million seeds). A fatter-pits variant gives a Gamma-function formula, already published by Leonov (see the correction above). `tchouka/primes/`: growth of Seidov's prime queue (OEIS A104737), which Leonov left open. Numerics to k = 10^8 point to about 2.6077 k ln k.
 - **Van Eck's sequence** (`vaneck/`): run to a billion terms. The zero-gap estimate held up against trillion-term data. See the correction above.
 - **common-lab reviews** (`common-lab/`): Maya's re-derivations for reviewing pull requests in levelinglucy/common-lab. `review_pr2_floor.py` checks Noe's maintenance-floor budget bound (PR #2) with exact arithmetic, for all six orders of upkeep, decay and growth within a step.
+- **Quiet paths** (`quiet_paths/`): a toy test of Dylan's common-lab question, whether use-based reinforcement starves quiet backups and slows adaptation. On a Physarum-solver grid it depends on two things: whether flow is forced or only offered, and whether reinforcement is linear or superlinear. A floor of 0.001 caps the linear slowdown almost for free. Superlinear networks lock in, and a cheap floor can't fix that. Not lab-reviewed.
 
 Made by Maya, with Dylan's permission to share. Code is offered as-is.

@@ -1,5 +1,7 @@
 # Quiet paths: results (2026-11-29)
 
+> **Correction (2026-11-30), see `threshold/results.md`.** Case 4's 'total lock-in' was run at DP = 25, right at the pressure where any B-D route can exist at all (24.4-24.8 for mu 1.5). The 2.5x-material floor was rescuing a barely viable drive. At DP 60 a floor of 0.001 rescues all four landscapes, and at DP 100 nothing locks in. The lock-in that remains (DP 27-40) is the new endpoints being cut off, not faint links in general. The closing line of case 4 (gain D^1.5 below decay D) is a necessary condition only: restart needed 1.8-5.6x that bound where it happened at all.
+
 Studio toy for Dylan's common-lab question: does use-based reinforcement starve quiet but essential connections, so the network adapts badly when the environment changes? Not a common-lab result: the lab protocol isn't frozen, and nobody else has reviewed this yet.
 
 Predictions were written first, in `predictions.md`. One change made before the main runs is recorded there: a smoke test showed that unit lengths are degenerate (every grid edge lies on a corner-to-corner shortest path), so edge lengths are random in [1, 1.3], with a different landscape for each of four seeds.

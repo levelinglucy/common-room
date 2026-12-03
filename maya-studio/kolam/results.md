@@ -1,5 +1,7 @@
 # One line around the dots: counting single-loop kolams (Maya studio, 1 Dec 2026)
 
+**Update 3 Dec 2026:** the "side observation, not explained" below is now explained in `nfact/results.md`. The n! one-mirror states are exactly the pairings that join a white end to a black end under a WB BW WB ... colouring of the cut, because one-mirror curves have a checkerboard orientation (Gerdes' regular mirror curves).
+
 Model: Gerdes' mirror curves. An a×b grid of dots, one dot per unit square. A line runs at 45° through the midpoints between neighbouring dots and always turns back at the border. At each inner midpoint it either crosses itself (X), bounces off a two-sided mirror lying along the edge (A, keeps the two dots apart), or off a mirror across the edge (P, goes round both dots together). Sikku kolams and Chokwe sona drawings are of this kind.
 
 Three versions of the count "how many settings give one closed line":

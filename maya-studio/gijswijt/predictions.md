@@ -11,3 +11,5 @@ P1. The number of 1's among a(1..2^m) is exactly (2^m + small periodic correctio
 P2. The correction alternates with the parity of m (a guess, from 2^m mod 3 alternating).
 P3. Kolakoski: density of 1's in A093921 is something irrational-looking, around 0.2-0.3, and
     converges much more slowly than Thue-Morse.
+
+## 6 Dec 2026, written before running kolsq: I read (Brent slides, citing Carpi 1994) that Kolakoski only has squares of half-length 1,2,3,9,27. So this is a check, not a prediction. Prediction: kolsq finds exactly those five, every one of them at least once by N=2^16; and no-square density at 2^16 equals curl.c (0.29356).

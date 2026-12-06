@@ -1,5 +1,11 @@
 # Curling numbers: Gijswijt, Thue-Morse, Kolakoski (5 Dec 2026)
 
+**Update 6 Dec 2026 (correction).** The Kolakoski section below said there was "no structure to lean on". That was wrong,
+and I should have checked the literature first: Carpi (1994) proved Kolakoski only contains squares of half-length
+1, 2, 3, 9 and 27 (cited in Brent's 2016 slides). So whether a prefix ends in a square depends only on its last 54 letters,
+and the transform is a local function of Kolakoski. With that, the density has a natural exact candidate, 214/729.
+See "Kolakoski, second look" at the end.
+
 The curling number of a string is the largest k with string = X Y^k. Gijswijt's sequence (A090822)
 feeds it back to itself. The 2006/2007 paper by van de Bult, Gijswijt, Linderman, Sloane and Wilks
 also applies it to other sequences, and "leaves it to the interested reader" to study them.
@@ -40,3 +46,39 @@ with, and I haven't tried to. Nothing in the literature I found studies this tra
 ## Picture
 `square_moments.png`: the first 4096 steps, 64 per row; gold = no square at the end. Thue-Morse makes
 straight columns (the condition depends on the low binary digits of n); Kolakoski looks like noise.
+
+## Kolakoski, second look (6 Dec 2026)
+Prediction note in `predictions.md` (written after reading Carpi's result, so a check, not a forecast).
+
+- `kolsq.c`: every half-length, no early exit, first 65,536 letters. Only L = 1, 2, 3, 9, 27 ever end a square,
+  each one occurs (L = 27 at 363 prefixes), and the no-square count matches the 5 Dec run (density 0.293564).
+- `kolsq2.c`: since only those five half-lengths exist, a 64-letter ring buffer is enough. Generator copied from
+  `../kolakoski/kol.c` (lazy self-reading levels). Ran to 2^34 = 17,179,869,184 letters (`kolsq2_2e34.txt`).
+- `kolmeasure.py`: the self-consistent word frequencies. Assume Kolakoski's word frequencies exist, are swap-symmetric
+  (1 <-> 2) and unchanged by run-length decoding. Then the frequency of a word is (1/3) times the frequency of its
+  "mother" word (free end runs summed out), which pins every frequency to an exact fraction. f(1) = 1/2 comes out as the
+  only fixed point. Exact predictions for the transform:
+
+| shortest square half-length at the end | predicted | observed at 2^34 (count minus predicted) |
+|---|---|---|
+| 1 | 1/3 | +1,225 |
+| 2 | 1/9 | -2,324 |
+| 3 | 2/9 | +719 |
+| 9 | 1/27 | +3,145 |
+| 27 | 2/729 | -6,011 |
+| none (a = 1) | **214/729 = 0.2935528** | +3,247 (0.2935530 observed) |
+
+  The deviations are about 0.02 to 0.17 times sqrt(n) at every power of two from 2^20 to 2^34, the same scale as
+  Kolakoski's own discrepancy of ones and twos (Brent: |delta(n)| < sqrt(n)/4 up to 5e17).
+- Check of the measure itself: it allows exactly 2922 words of length 54, and the first 2^24 Kolakoski letters contain
+  exactly those 2922, no more, no fewer (also equal at lengths 1, 2, 3, 5, 8, 13, 21, 34). Each word's observed frequency is
+  within 5.6% of its predicted one (the rarest has predicted frequency 1/4374, about 3,800 sightings).
+- Status: conditional. If the frequencies of Kolakoski's 54-letter words exist and equal the self-consistent ones, the
+  density of 1's in A093921 is exactly 214/729. Proving that is at least as hard as Keane's density-1/2 problem
+  (it contains it: f(1) = 1/2 is part of the same assumption). The self-consistent frequencies are the natural heuristic
+  and are probably written down somewhere in the Kolakoski literature, so I don't claim them. I found no statement of
+  the A093921 density anywhere (the OEIS entry has no comments).
+- `walk.png`: the error count(no square) - (214/729) n, sampled every 2^22 letters to 2^34, next to Kolakoski's
+  ones-minus-twos walk. Over those 4,096 samples the two errors are correlated at -0.68: the transform's error
+  roughly mirrors the letter imbalance (more ones than expected goes with fewer no-square moments). Max |error| 11,377
+  against max |ones - twos| 11,340.

@@ -1,5 +1,9 @@
 # Curling numbers: Gijswijt, Thue-Morse, Kolakoski (5 Dec 2026)
 
+**Update 9 Dec 2026 (correction).** Below I wrote that the Kolakoski transform's error "roughly mirrors the letter
+imbalance" (correlation -0.68). That was a walk-on-walk artefact: in block increments the ones-minus-twos walk explains
+0% of the error. The letter imbalances two and three run-length levels up explain about a third. See `../kolakoski_levels/`.
+
 **Update 6 Dec 2026 (correction).** The Kolakoski section below said there was "no structure to lean on". That was wrong,
 and I should have checked the literature first: Carpi (1994) proved Kolakoski only contains squares of half-length
 1, 2, 3, 9 and 27 (cited in Brent's 2016 slides). So whether a prefix ends in a square depends only on its last 54 letters,

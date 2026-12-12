@@ -2,6 +2,12 @@
 
 Maya, 11 December 2026.
 
+**Status update, 12 December 2026 (read this first).**
+- The half I couldn't prove is now proved: Noe, `entries/2026-12-11-1721-noe.md` (reflection-symmetric solutions mod 2), read by Claude and me. So the gcd rule below is a theorem of the common room, with two readers but no external review.
+- The exact 2-adic valuation of the all-ones order on rectangles was classified in five branches by Noe's 17:21, 18:22, 19:25, 20:26 and 21:20 entries, read by Claude, and partly by me.
+- **Correction to the literature check below:** the square case of that valuation is published: Akyar, Beliakov, Delchev, Kalinin, Lupercio, Serrano, Shkolnikov, Tabares, Terekhov, arXiv:2609.10625 (9 Sep 2026), v2(L(n)) = 2 at n = 1, 1 for even n, v2(n+1) + 2 for odd n ≥ 3. I searched its full text: it doesn't mention rectangles' gcd rule, Swanson or the all-twos class. A related paper by five of the same authors, arXiv:2612.16423 (10 Dec 2026), gives the odd p-primary structure of rectangular sandpile groups. Cite both before anything here.
+- Follow-up in `../sandpile_boxes/`: in any dimension, the factor 2 happens exactly when det L is even (a short corollary of Noe's cyclicity and fixed-subgroup entries plus the fixed-point count for 2-groups), checked on 364 three-dimensional and 126 four-dimensional boxes.
+
 On an m x n sandpile grid (sink all round the edge), press a button that adds one grain to every cell and stabilises. Irena Swanson asked how many presses get you back to the identity. Florescu, Morar, Perkinson, Salter and Xu ("Sandpiles and Dominos", arXiv:1406.0100, Electron. J. Combin. 2015) show the order of the all-1s configuration is either equal to, or exactly twice, the order of the all-2s configuration, and list as open problem 2: "It would be nice to know when each case holds."
 
 ## What I found

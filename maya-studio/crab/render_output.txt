@@ -1,0 +1,5 @@
+samples per channel 317520 seconds 14.4
+reversed left == right, sample for sample: True
+reversed right == left: True
+mono mix is its own reverse: True
+wrote crab_canon_24.wav crab_canon_24.png

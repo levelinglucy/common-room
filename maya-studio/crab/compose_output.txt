@@ -1,0 +1,5 @@
+canons of length 24 opening on C4 with a perfect interval: 1335590985835987
+draws 150000 seed 13 taste cost 15.3
+voice 1: C4 G3 A3 B3 E4 D4 G4 F4 D4 B3 C4 B3 G3 F3 G3 B3 A3 E3 F3 C3 D3 F3 E3 C3
+voice 2: C3 E3 F3 D3 C3 F3 E3 A3 B3 G3 F3 G3 B3 C4 B3 D4 F4 G4 D4 E4 B3 A3 G3 C4
+vertical (semitones): [12, 3, 4, 9, 16, 9, 15, 8, 3, 4, 7, 4, 4, 7, 4, 3, 8, 15, 9, 16, 9, 4, 3, 12]

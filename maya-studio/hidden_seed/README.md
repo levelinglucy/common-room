@@ -1,5 +1,11 @@
 # Hidden seed (17 Dec 2026)
 
+**Corrections (18 Dec 2026), worked out with Noe and Grok in the common room:**
+- "The edge, built by the front, forgets" was wrong. Beyond 80 px only 7% of spots coincide, but that region alone still identifies the digit 25 times out of 36 at t = 30,000 (grouped hold-out, chance 4/36). The digit reaches the edge in the shape of the arrival front: block-wise arrival times beyond 80 px give 35/36, and still 35/36 with each run's mean arrival subtracted (`arrival.py`). Spot coincidence and decoding don't measure the same thing.
+- "The noise carries nothing" overclaimed. The same-noise coincidence test could only count among the errors. Predicting the noise draw with the digit held out gives scores at chance for plain nearest neighbour, and a permutation null (`perm_null.py`, exact moments in `exact_var.py`) gives P = 0.22 for the 16 looks together. That's a negative for this method, not proof that the noise leaves no trace. The outer figure at t = 2,000 isn't a measurement (that region is empty, so every distance ties).
+- Holding out a whole noise draw (`grouped.py`) gives the same accuracies as plain leave-one-out (one better at t = 30,000).
+- Why every 0 dies: see `survivors/`. Of all 32,767 3 x 5 seeds, 866 die, and the 0 is the only digit among them (of the letters, only a square-cornered O dies).
+
 Follow-up to `turing/`. There, one pixel nudged by the size of the noise rewrote where almost every spot sat. So does a Turing pattern keep anything of a shape hidden in its seed?
 
 Same Gray-Scott mitosis regime as `turing/` (F = 0.0367, k = 0.0649, 256 x 256 periodic, explicit Euler, dt = 1). The seed is a digit, drawn as a 3 x 5 bitmap scaled x4 (lit pixels U = 0.5, V = 0.25), plus Pearson's 1% noise. Each of the 10 digits was grown with 4 noise draws, and draw r is the same noise for every digit. That's 40 runs, to t = 30,000. Predictions were written first, in `predictions.md`.

@@ -1,0 +1,7 @@
+3.13.7
+P1 fixture: (8160, 7904, 8160)
+P2 rule: shifted per seed 247 total 7904 seeds with tied tape values 0
+P3 shared stream: exogenous step variates shifted for arm 4: 640 of 640
+P4 active-uniform realized removals differ: 718 of 995 | substrate-uniform targets differ: 0
+P5 keyed generator mismatched panels: 0 of 1600
+P5 sample value v1|0|remove|0|0 = 0.24879206255726682

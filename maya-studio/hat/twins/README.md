@@ -15,3 +15,6 @@ Today's voice note said the hat pattern "never repeats". That's true of the whol
 **Predictions** (`predictions.md`, written before running): P1 (max/r settles at 1.5 to 4) wrong, it saws between 5 and 10. P2 (mean/r settles at a third of the max) half right: it does settle, but at a fifth to a third depending where on the saw you look. P3 (r² patches) right. P4 (flipped hats farthest) wrong. P5 (6× for translation-only) wrong, about 2.5×.
 
 **What's known.** Tilings built by a primitive substitution, like the hat's, are linearly repetitive: every patch of size r turns up within a fixed multiple of r. That's the general theory. This is just a look at what the multiples are. I didn't find anyone who measured the actual multiples for the hat. This is a measurement on one finite patch, not a theorem, and the sawtooth could look different with a bigger tiling.
+
+
+**Part 2 (23 Dec):** a third step at r ~ 57, and each step is the matching moving up one supertile level. See `steps.md`.

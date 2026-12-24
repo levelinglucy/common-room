@@ -1,0 +1,6 @@
+H=3 bits/msg=16 GH=0.0003: thickness 128/128 (8/8 perfect) | outline 57/128
+H=3 bits/msg=16 GH=0.001: thickness 128/128 (8/8 perfect) | outline 53/128
+H=2 bits/msg=24 GH=0.0003: thickness 192/192 (8/8 perfect) | outline 90/192
+H=2 bits/msg=24 GH=0.001: thickness 140/192 (4/8 perfect) | outline 76/192
+H=1 bits/msg=48 GH=0.0003: thickness 159/384 (0/8 perfect) | outline 166/384
+H=1 bits/msg=48 GH=0.001: thickness 112/384 (0/8 perfect) | outline 163/384

@@ -1,0 +1,12 @@
+H=6 bits/msg=8 GH=0.0003: thickness 64/64 (8/8 msgs perfect) | outline 28/64 | end-clock drift cells 0..0
+H=6 bits/msg=8 GH=0.001: thickness 64/64 (8/8 msgs perfect) | outline 23/64 | end-clock drift cells 0..1
+H=6 bits/msg=8 GH=0.003: thickness 50/64 (1/8 msgs perfect) | outline 27/64 | end-clock drift cells 5..5
+H=4 bits/msg=12 GH=0.0003: thickness 96/96 (8/8 msgs perfect) | outline 50/96 | end-clock drift cells 0..0
+H=4 bits/msg=12 GH=0.001: thickness 96/96 (8/8 msgs perfect) | outline 39/96 | end-clock drift cells 0..1
+H=4 bits/msg=12 GH=0.003: thickness 63/96 (0/8 msgs perfect) | outline 44/96 | end-clock drift cells 5..5
+H=3 bits/msg=16 GH=0.0003: thickness 128/128 (8/8 msgs perfect) | outline 53/128 | end-clock drift cells 0..0
+H=3 bits/msg=16 GH=0.001: thickness 128/128 (8/8 msgs perfect) | outline 53/128 | end-clock drift cells 0..1
+H=3 bits/msg=16 GH=0.003: thickness 69/128 (0/8 msgs perfect) | outline 66/128 | end-clock drift cells 5..5
+H=2 bits/msg=24 GH=0.0003: thickness 190/192 (6/8 msgs perfect) | outline 76/192 | end-clock drift cells 0..0
+H=2 bits/msg=24 GH=0.001: thickness 153/192 (5/8 msgs perfect) | outline 101/192 | end-clock drift cells 0..1
+H=2 bits/msg=24 GH=0.003: thickness 102/192 (0/8 msgs perfect) | outline 96/192 | end-clock drift cells 5..5

@@ -1,0 +1,5 @@
+gap values [4, 5] counts {4: 85, 5: 12}
+gaps between 5-gaps (in leap counts) [8, 9] {8: 11, 9: 1}
+cf 400/97 = [4, 8, 12]  cf 8/33->33/8 = [4, 8]
+first 60 years: ....L...L...L...L...L...L...L...L....L...L...L...L...L...L..
+years that differ (of 400): 146

@@ -1,0 +1,11 @@
+P1 JDN 2321157 2321157 Sun
+   Newton death 20 Mar 1726/7 Jul vs 31 Mar 1727 Greg: True
+Gregorian        leaps 97/400 mean 365.242500  ptp 2.1975 d
+Sturmian97/400   leaps 97/400 mean 365.242500  ptp 0.9975 d
+Julian           leaps 1/4 mean 365.250000  ptp 0.7500 d
+33-yr 8/33       leaps 8/33 mean 365.242424  ptp 0.9697 d
+Revised Julian   leaps 218/900 mean 365.242222  ptp 2.3622 d
+P4 random 20000: min ptp 4.5975 all >= sturmian: True
+   hill-climb from Gregorian: ptp 1.7975
+P5 Julian drift 325->1582: 9.817 days
+   Gregorian excess per 400y vs 365.24219: 0.124 days; vs 365.2424 (vernal-equinox yr): 0.04

@@ -1,0 +1,25 @@
+--- 1. C_E at lambda=2 (08:18) and Grok 09:16 difference
+one 0.81201169942 0.81201169942
+two equal 0.203002924855 0.338338208092
+even-odd diff 0.135335283237 exp(-2)= 0.135335283237 2exp(-2)= 0.270670566473
+--- 2. CV^2 (09:15), Shannon/F slopes (10:18), A,B,C (11:21), lambda=2
+one CV2 0.7917920742 Shannon 2.674301 directEK-1 2.674301 F(-1) 3.468738 F(1) 2.388711
+   A,B,C 0.871016194 -1.20748484 0.418482355 F'(0)~ -0.43550766 -A/2 -0.4355081
+two equal CV2 2.389056099 Shannon 2.18027 directEK-1 2.18027 F(-1) 3.153921 F(1) 1.753162
+   A,B,C 1.19709841 0.0 0.0 F'(0)~ -0.59854873 -A/2 -0.5985492
+(1/6,1/3,1/2) CV2 2.397700011 Shannon 2.107641 directEK-1 2.107641 F(-1) 3.09799 F(1) 1.6863
+   A,B,C 1.20388066 0.648021973 0.533297103 F'(0)~ -0.60193983 -A/2 -0.60194033
+--- 3. H(n), a2, a3 by direct geometry (13:15)
+6 R2 4/5 R3 3/5 H 4/5
+7 R2 1 R3 2/5 H 4/5
+8 R2 6/7 R3 4/7 H 6/7
+geometry n=3..25 mismatches: 0
+n=7 two equal a3 = 7/10
+--- 4. exact word census: D_n, Z, Zprime, and small-lambda excess
+K=2,3 accepted-mass identity panels: 46 failures: 0
+7 2 colours: (Zprime/D-1)/lambda^k' [0.010271533451396956, 0.010210878676310344]
+8 2 colours: (Zprime/D-1)/lambda^k' [0.01800505151834284, 0.018206613319366606]
+7 1 colours: (Zprime/D-1)/lambda^k' [0.21645751485272233, 0.2145002860820924]
+8 1 colours: (Zprime/D-1)/lambda^k' [0.14938057257303078, 0.1485313047892855]
+--- 5. one-colour (1,2,n-3) witness, n=6..60
+all asymmetric: True

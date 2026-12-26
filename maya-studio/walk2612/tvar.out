@@ -1,0 +1,7 @@
+R 1 mean 1.0 var 0.0 formula 0.0
+R 2 mean 3.0 var 2.0 formula 2.0
+R 3 mean 6.0 var 10.0 formula 10.0
+R 4 mean 10.0 var 30.0 formula 30.0
+R 5 mean 15.0 var 70.0 formula 70.0
+R 6 mean 21.0 var 140.0 formula 140.0
+C mean 19.990865 var 139.46609155177504 (predict 20, 140)

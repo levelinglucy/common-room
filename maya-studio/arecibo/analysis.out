@@ -1,0 +1,39 @@
+truth 1679 ones 397 | Oregon page == truth: True
+summary 1677 ones 397 edits vs truth: [('delete', 390, 392, 390, 390)]
+answer 1684 ones 397 edits vs truth: [('insert', 90, 90, 90, 91), ('insert', 221, 221, 222, 223), ('insert', 917, 917, 919, 920), ('insert', 1409, 1409, 1412, 1413), ('insert', 1443, 1443, 1447, 1448)]
+
+1. blind width (top 3 of 2..120, score = 1 - mismatch/expected)
+  truth [(23, 0.244), (2, 0.171), (46, 0.149)]
+  summary [(23, 0.244), (2, 0.171), (46, 0.152)]
+  answer [(23, 0.245), (2, 0.172), (46, 0.149)]
+
+2. vertical mismatches at lag 23 / lag 46
+  truth 452 502
+  summary 452 500
+  answer 452 502
+
+3. greedy repair at lag 23 (min gain 1)
+  best single edit on the TRUE message: (-5, ('ins', 83))
+  summary -> 1683 equals truth: False edits made: 40
+  answer -> 1692 equals truth: False edits made: 40
+
+4. how visible is one zero indel in the true message?
+  delete a 0 1282 positions; no rise in mismatches: 730 0.569
+  insert a 0 1680 positions; no rise in mismatches: 903 0.537
+  delete inside zero-run length 1 - 3 : 177 positions, invisible 0.384
+  delete inside zero-run length 4 - 7 : 311 positions, invisible 0.559
+  delete inside zero-run length 8 - 22 : 587 positions, invisible 0.479
+  delete inside zero-run length 23 - 998 : 207 positions, invisible 1.0
+  distinct one-insert / one-delete pictures that score as well as the truth: 187 104
+
+5. the seven real errors (truth coordinates)
+  del at  390 row 16 col 22  mismatch change 0  zero-run 28
+  del at  391 row 17 col  0  mismatch change 0  zero-run 28
+  ins at   90 row  3 col 21  mismatch change 0  zero-run 37
+  ins at  221 row  9 col 14  mismatch change 0  zero-run 32
+  ins at  917 row 39 col 20  mismatch change 0  zero-run 8
+  ins at 1409 row 61 col  6  mismatch change 0  zero-run 16
+  ins at 1443 row 62 col 17  mismatch change 0  zero-run 9
+  zeros 1282 in runs >= 8: 794 0.619
+
+6. residue: length mod 23 -> 21 5

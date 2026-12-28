@@ -1,0 +1,19 @@
+R=2 rho=0.869876 check=0.869876 pos [0.1818 0.3429 0.2835 0.1919] miss [0.6929 0.3071] P(pos3|m=R-1)=0.271 idle-at-end=0.426
+R=3 rho=0.944797 check=0.944797 pos [0.1693 0.3248 0.2846 0.2213] miss [0.6276 0.2568 0.1156] P(pos3|m=R-1)=0.432 idle-at-end=0.604
+R=4 rho=0.972196 check=0.972196 pos [0.1605 0.3119 0.2852 0.2424] miss [0.6026 0.2402 0.1053 0.0519] P(pos3|m=R-1)=0.608 idle-at-end=0.756
+R=6 rho=0.990445 check=0.990445 pos [0.1505 0.2972 0.2856 0.2667] miss [0.5833 0.2287 0.0987 0.0479] P(pos3|m=R-1)=0.863 idle-at-end=0.927
+R=8 rho=0.996091 check=0.996091 pos [0.1462 0.2907 0.2857 0.2774] miss [0.5764 0.2249 0.0967 0.0467] P(pos3|m=R-1)=0.962 idle-at-end=0.981
+R=12 rho=0.999259 check=0.999259 pos [0.1435 0.2867 0.2857 0.2841] miss [0.5724 0.2227 0.0955 0.046 ] P(pos3|m=R-1)=0.998 idle-at-end=0.999
+H=2,K=2,R=1..8 [np.float64(1.0), np.float64(0.6447), np.float64(0.6637), np.float64(0.6344), np.float64(0.6386), np.float64(0.6308), np.float64(0.6323), np.float64(0.6293)]
+H=3,K=3,R=1..10 [np.float64(1.0), np.float64(0.6213), np.float64(0.6314), np.float64(0.6169), np.float64(0.6177), np.float64(0.6163), np.float64(0.6163), np.float64(0.6162), np.float64(0.6161), np.float64(0.6161)]
+1) Is the miss clock a function of the site? Quasi-stationary mass split by clock value:
+  R=3 site 0: P(clock=m | site) = [0.6769 0.2388 0.0843]
+  R=3 site 1: P(clock=m | site) = [0.6769 0.2388 0.0843]
+  R=3 site 2: P(clock=m | site) = [0.6769 0.2388 0.0843]
+  R=3 site 3: P(clock=m | site) = [0.4538 0.3202 0.226 ]
+  R=8 site 0: P(clock=m | site) = [0.6655 0.2227 0.0745 0.0249 0.0083 0.0028 0.0009 0.0003]
+  R=8 site 1: P(clock=m | site) = [0.6655 0.2227 0.0745 0.0249 0.0083 0.0028 0.0009 0.0003]
+  R=8 site 2: P(clock=m | site) = [0.6655 0.2227 0.0745 0.0249 0.0083 0.0028 0.0009 0.0003]
+  R=8 site 3: P(clock=m | site) = [0.3446 0.2306 0.1544 0.1033 0.0691 0.0463 0.031  0.0207]
+2) Running maximum of the signed walk on -3..3 started at 0 (no idling)
+  most records in any run: 3 (2000 runs of 10^4 steps)

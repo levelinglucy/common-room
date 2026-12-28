@@ -1,0 +1,61 @@
+n=  4 named=[0, 1] skipped=[] infinity from r=3
+n=  5 named=[0, 1] skipped=[] infinity from r=3
+n=  6 named=[0, 1, 3] skipped=[2] infinity from r=4
+n=  7 named=[0, 1, 2] skipped=[] infinity from r=4
+n=  8 named=[0, 1, 2, 3] skipped=[] infinity from r=5
+n=  9 named=[0, 1, 2, 3] skipped=[] infinity from r=5
+n= 10 named=[0, 1, 2, 4] skipped=[3] infinity from r=6
+n= 11 named=[0, 1, 2, 3] skipped=[] infinity from r=6
+n= 12 named=[0, 1, 2, 3, 5] skipped=[4] infinity from r=7
+n= 13 named=[0, 1, 2, 3, 4] skipped=[] infinity from r=7
+n= 14 named=[0, 1, 2, 3, 5] skipped=[4] infinity from r=8
+n= 15 named=[0, 1, 2, 3, 4] skipped=[] infinity from r=8
+n= 16 named=[0, 1, 2, 3, 4, 5] skipped=[] infinity from r=9
+n= 17 named=[0, 1, 2, 3, 4, 5] skipped=[] infinity from r=9
+n= 18 named=[0, 1, 2, 3, 4, 6] skipped=[5] infinity from r=10
+n= 19 named=[0, 1, 2, 3, 4, 5] skipped=[] infinity from r=10
+n= 20 named=[0, 1, 2, 3, 4, 5, 6] skipped=[] infinity from r=11
+n= 21 named=[0, 1, 2, 3, 4, 5] skipped=[] infinity from r=11
+n= 22 named=[0, 1, 2, 3, 4, 5, 6] skipped=[] infinity from r=12
+n= 23 named=[0, 1, 2, 3, 4, 5, 6] skipped=[] infinity from r=12
+n= 24 named=[0, 1, 2, 3, 4, 5, 7] skipped=[6] infinity from r=13
+n= 25 named=[0, 1, 2, 3, 4, 5, 6] skipped=[] infinity from r=13
+n= 26 named=[0, 1, 2, 3, 4, 5, 7] skipped=[6] infinity from r=14
+n= 27 named=[0, 1, 2, 3, 4, 5, 6] skipped=[] infinity from r=14
+n= 28 named=[0, 1, 2, 3, 4, 5, 6, 7] skipped=[] infinity from r=15
+n= 29 named=[0, 1, 2, 3, 4, 5, 6] skipped=[] infinity from r=15
+n= 30 named=[0, 1, 2, 3, 4, 5, 6, 7] skipped=[] infinity from r=16
+n= 31 named=[0, 1, 2, 3, 4, 5, 6] skipped=[] infinity from r=16
+n= 32 named=[0, 1, 2, 3, 4, 5, 6, 7] skipped=[] infinity from r=17
+n= 33 named=[0, 1, 2, 3, 4, 5, 6, 7] skipped=[] infinity from r=17
+n= 34 named=[0, 1, 2, 3, 4, 5, 6, 8] skipped=[7] infinity from r=18
+n= 35 named=[0, 1, 2, 3, 4, 5, 6, 7] skipped=[] infinity from r=18
+n= 36 named=[0, 1, 2, 3, 4, 5, 6, 8] skipped=[7] infinity from r=19
+n= 37 named=[0, 1, 2, 3, 4, 5, 6, 7] skipped=[] infinity from r=19
+n= 38 named=[0, 1, 2, 3, 4, 5, 6, 8] skipped=[7] infinity from r=20
+n= 39 named=[0, 1, 2, 3, 4, 5, 6, 7] skipped=[] infinity from r=20
+n= 40 named=[0, 1, 2, 3, 4, 5, 6, 7, 8] skipped=[] infinity from r=21
+n= 41 named=[0, 1, 2, 3, 4, 5, 6, 7] skipped=[] infinity from r=21
+n= 42 named=[0, 1, 2, 3, 4, 5, 6, 7, 8] skipped=[] infinity from r=22
+n= 43 named=[0, 1, 2, 3, 4, 5, 6, 7] skipped=[] infinity from r=22
+n= 44 named=[0, 1, 2, 3, 4, 5, 6, 7, 8] skipped=[] infinity from r=23
+n= 45 named=[0, 1, 2, 3, 4, 5, 6, 7] skipped=[] infinity from r=23
+n= 46 named=[0, 1, 2, 3, 4, 5, 6, 7, 9] skipped=[8] infinity from r=24
+n= 47 named=[0, 1, 2, 3, 4, 5, 6, 7, 8] skipped=[] infinity from r=24
+n= 48 named=[0, 1, 2, 3, 4, 5, 6, 7, 9] skipped=[8] infinity from r=25
+n= 49 named=[0, 1, 2, 3, 4, 5, 6, 7, 8] skipped=[] infinity from r=25
+n= 50 named=[0, 1, 2, 3, 4, 5, 6, 7, 9] skipped=[8] infinity from r=26
+n= 51 named=[0, 1, 2, 3, 4, 5, 6, 7, 8] skipped=[] infinity from r=26
+n= 52 named=[0, 1, 2, 3, 4, 5, 6, 7, 9] skipped=[8] infinity from r=27
+n= 53 named=[0, 1, 2, 3, 4, 5, 6, 7, 8] skipped=[] infinity from r=27
+n= 54 named=[0, 1, 2, 3, 4, 5, 6, 7, 9] skipped=[8] infinity from r=28
+n= 55 named=[0, 1, 2, 3, 4, 5, 6, 7, 8] skipped=[] infinity from r=28
+n= 56 named=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9] skipped=[] infinity from r=29
+n= 57 named=[0, 1, 2, 3, 4, 5, 6, 7, 8] skipped=[] infinity from r=29
+n= 58 named=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9] skipped=[] infinity from r=30
+n= 59 named=[0, 1, 2, 3, 4, 5, 6, 7, 8] skipped=[] infinity from r=30
+n= 60 named=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9] skipped=[] infinity from r=31
+n= 78 named=[0, 1, 2, 3, 4, 5, 6, 7, 8, 10] skipped=[9] infinity from r=40
+n=104 named=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11] skipped=[10] infinity from r=53
+n=156 named=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12] skipped=[11] infinity from r=79
+n=208 named=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 13] skipped=[12] infinity from r=105

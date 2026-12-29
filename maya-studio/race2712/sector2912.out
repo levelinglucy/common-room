@@ -1,0 +1,3 @@
+stationary product mass in sector a-b even: 0.510204081632653 =25/49? True
+stationary B_99=0.4777932812 B_100=0.4766518177 B_101=0.4777932812 max |identity residual| L=1..101: 3.16e-09
+sector-balanced B_99=0.4772225495 B_100=0.4772225495 B_101=0.4772225495 max |identity residual| L=1..101: 3.16e-09

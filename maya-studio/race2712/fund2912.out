@@ -1,0 +1,10 @@
+return times [7, 7/2, 7/2, 7/2]
+N Matrix([[9/2, 6, 3], [3, 6, 3], [3/2, 3, 3]])
+hit 3 Matrix([[27/2, 12, 15/2]])
+hit 0 from 1,2,3 Matrix([[9, 15, 18]])
+var visits to 0 [63/4, 15, 39/4]
+var visits to 1 [30, 30, 24]
+var visits to 2 [6, 6, 6]
+h check Matrix([[0, 0, 0, 0]])
+q Matrix([[8/49, 32/147, 8/21, 32/49]]) pi.q 8/21
+k check Matrix([[0, 0, 0, 0]])

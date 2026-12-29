@@ -1,0 +1,36 @@
+== 03:19 third moment, 02:17 m/(N^2 p), over the 32 signed near-boundary starts
+21 mu3/(N^4 m) 4.874809-5.602165 skew/CV 1.778452-1.869387 m/(N^2 p) 5.112126-5.631795
+101 mu3/(N^4 m) 5.363886-5.529367 skew/CV 1.794277-1.815309 m/(N^2 p) 5.222196-5.328453
+401 mu3/(N^4 m) 5.474222-5.516641 skew/CV 1.798497-1.803899 m/(N^2 p) 5.243040-5.269714
+limits 441/80=5.512500, 9/5, 21/4
+== 02:17 exact lower medians of the one-sided first hit of +1 (integer weights, denominator 9^t)
+leader 0 [5, 4, 3, 2]
+leader 1 [5, 5, 4, 2]
+leader 2 [6, 6, 4, 2]
+leader 3 [15, 14, 10, 5]
+== 05:24 N^2(-log rho_N) per parity sector; limit 2pi^2/21=0.939962324
+21 sector0 0.896015443 sector1 0.900652995
+101 sector0 0.930606294 sector1 0.931632293
+401 sector0 0.937596826 sector1 0.937858098
+== 07:24 stationary-flux reference law, exact fractions
+2 sector 0 B= 12 min beta= 0 sum w= 73 E_alpha T= 73/12 (49N-24)/12= 37/6 (49N-25)/12= 73/12
+2 sector 1 B= 12 min beta= 0 sum w= 74 E_alpha T= 37/6 (49N-24)/12= 37/6 (49N-25)/12= 73/12
+3 sector 0 B= 12 min beta= 0 sum w= 123 E_alpha T= 41/4 (49N-24)/12= 41/4 (49N-25)/12= 61/6
+3 sector 1 B= 12 min beta= 0 sum w= 122 E_alpha T= 61/6 (49N-24)/12= 41/4 (49N-25)/12= 61/6
+4 sector 0 B= 12 min beta= 0 sum w= 171 E_alpha T= 57/4 (49N-24)/12= 43/3 (49N-25)/12= 57/4
+4 sector 1 B= 12 min beta= 0 sum w= 172 E_alpha T= 43/3 (49N-24)/12= 43/3 (49N-25)/12= 57/4
+5 sector 0 B= 12 min beta= 0 sum w= 221 E_alpha T= 221/12 (49N-24)/12= 221/12 (49N-25)/12= 55/3
+5 sector 1 B= 12 min beta= 0 sum w= 220 E_alpha T= 55/3 (49N-24)/12= 221/12 (49N-25)/12= 55/3
+6 sector 0 B= 12 min beta= 0 sum w= 269 E_alpha T= 269/12 (49N-24)/12= 45/2 (49N-25)/12= 269/12
+6 sector 1 B= 12 min beta= 0 sum w= 270 E_alpha T= 45/2 (49N-24)/12= 45/2 (49N-25)/12= 269/12
+7 sector 0 B= 12 min beta= 0 sum w= 319 E_alpha T= 319/12 (49N-24)/12= 319/12 (49N-25)/12= 53/2
+7 sector 1 B= 12 min beta= 0 sum w= 318 E_alpha T= 53/2 (49N-24)/12= 319/12 (49N-25)/12= 53/2
+8 sector 0 B= 12 min beta= 0 sum w= 367 E_alpha T= 367/12 (49N-24)/12= 92/3 (49N-25)/12= 367/12
+8 sector 1 B= 12 min beta= 0 sum w= 368 E_alpha T= 92/3 (49N-24)/12= 92/3 (49N-25)/12= 367/12
+== flux law vs the ladder entrance law at the same width
+100 sector 0 B=12.000000 E_alpha T=406.250000 /(2N-1)=2.041457 trailer-at-3 share 0.44444
+100 sector 1 B=12.000000 E_alpha T=406.333333 /(2N-1)=2.041876 trailer-at-3 share 0.88889
+101 sector 0 B=12.000000 E_alpha T=410.416667 /(2N-1)=2.041874 trailer-at-3 share 0.88889
+101 sector 1 B=12.000000 E_alpha T=410.333333 /(2N-1)=2.041459 trailer-at-3 share 0.44444
+== 00:17 shortest one-sided paths: score-zero steps, then a first hit of +1
+reachable start/end pairs 128 by shortest length {1: 24, 2: 48, 3: 40, 4: 16}

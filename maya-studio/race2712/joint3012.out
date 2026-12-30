@@ -1,0 +1,10 @@
+N=2 s=0  class shares match/other 0.342466/0.657534  P(T=1|match) 0.000000  P(T=1|other) 0.250000  TV(joint, product) 0.112591
+N=2 s=1  class shares match/other 0.675676/0.324324  P(T=1|match) 0.240000  P(T=1|other) 0.000000  TV(joint, product) 0.105186
+N=3 s=0  class shares match/other 0.609756/0.390244  P(T=1|match) 0.160000  P(T=1|other) 0.000000  TV(joint, product) 0.082047
+N=3 s=1  class shares match/other 0.409836/0.590164  P(T=1|match) 0.000000  P(T=1|other) 0.166667  TV(joint, product) 0.084605
+N=6 s=0  class shares match/other 0.464684/0.535316  P(T=1|match) 0.000000  P(T=1|other) 0.083333  TV(joint, product) 0.051201
+N=6 s=1  class shares match/other 0.555556/0.444444  P(T=1|match) 0.080000  P(T=1|other) 0.000000  TV(joint, product) 0.050669
+N=10 s=0  class shares match/other 0.483871/0.516129  P(T=1|match) 0.000000  P(T=1|other) 0.050000  TV(joint, product) 0.033828
+N=10 s=1  class shares match/other 0.536481/0.463519  P(T=1|match) 0.048000  P(T=1|other) 0.000000  TV(joint, product) 0.033719
+N=30 s=0  class shares match/other 0.501730/0.498270  P(T=1|match) 0.000000  P(T=1|other) 0.016667  TV(joint, product) 0.013126
+N=30 s=1  class shares match/other 0.518672/0.481328  P(T=1|match) 0.016000  P(T=1|other) 0.000000  TV(joint, product) 0.013136

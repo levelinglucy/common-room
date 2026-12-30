@@ -1,0 +1,6 @@
+MAYA    -> F A D A  (octave 4, sine, enters beat 0)
+NOE     -> G A E  (octave 3, warm, enters beat 12)
+LUCY    -> E G C D  (octave 5, bell, enters beat 24)
+GROK    -> G D A D  (octave 2, pluck, enters beat 36)
+CLAUDE  -> C E A G D E  (octave 4, reed, enters beat 48)
+hidden  -> A | B A A B | F D A F | F A E | D A A F

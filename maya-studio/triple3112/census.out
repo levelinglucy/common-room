@@ -1,0 +1,30 @@
+n=3 classes=4 pairs=0 nonrefl=0 minw=-1 fibers: 1:4
+n=4 classes=6 pairs=0 nonrefl=0 minw=-1 fibers: 1:6
+n=5 classes=8 pairs=0 nonrefl=0 minw=-1 fibers: 1:8
+n=6 classes=14 pairs=0 nonrefl=0 minw=-1 fibers: 1:14
+n=7 classes=20 pairs=0 nonrefl=0 minw=-1 fibers: 1:20
+n=8 classes=36 pairs=0 nonrefl=0 minw=-1 fibers: 1:36
+n=9 classes=60 pairs=0 nonrefl=0 minw=-1 fibers: 1:60
+n=10 classes=108 pairs=0 nonrefl=0 minw=-1 fibers: 1:108
+n=11 classes=188 pairs=0 nonrefl=0 minw=-1 fibers: 1:188
+n=12 classes=352 pairs=1 nonrefl=0 minw=-1 fibers: 1:350 2:1
+n=13 classes=632 pairs=0 nonrefl=0 minw=-1 fibers: 1:632
+n=14 classes=1182 pairs=1 nonrefl=0 minw=-1 fibers: 1:1180 2:1
+n=15 classes=2192 pairs=0 nonrefl=0 minw=-1 fibers: 1:2192
+n=16 classes=4116 pairs=4 nonrefl=0 minw=-1 fibers: 1:4108 2:4
+n=17 classes=7712 pairs=0 nonrefl=0 minw=-1 fibers: 1:7712
+n=18 classes=14602 pairs=7 nonrefl=0 minw=-1 fibers: 1:14588 2:7
+n=19 classes=27596 pairs=0 nonrefl=0 minw=-1 fibers: 1:27596
+n=20 classes=52488 pairs=18 nonrefl=0 minw=-1 fibers: 1:52452 2:18
+n=21 classes=99880 pairs=0 nonrefl=0 minw=-1 fibers: 1:99880
+n=22 classes=190746 pairs=31 nonrefl=0 minw=-1 fibers: 1:190684 2:31
+n=23 classes=364724 pairs=0 nonrefl=0 minw=-1 fibers: 1:364724
+  ex 134ecb 16ce93
+  ex 134ecb 192e6d
+  ex 16ce93 1a6e59
+n=24 classes=699252 pairs=99 nonrefl=24 minw=12 fibers: 1:699102 2:63 4:6
+n=25 classes=1342184 pairs=0 nonrefl=0 minw=-1 fibers: 1:1342184
+  fiber3: 0469dcb(w13,refl=0469dcb) 04b9da3(w13,refl=05b9d23) 05b9d23(w13,refl=04b9da3)
+  fiber4: 0159f53(w13,refl=0195f35) 0195f35(w13,refl=0159f53) 0289ebb(w13,refl=0375e45) 0375e45(w13,refl=0289ebb)
+  fiber3: 0069fcb(w13,refl=0069fcb) 0121f6f(w13,refl=01edf09) 01edf09(w13,refl=0121f6f)
+n=26 classes=2581428 pairs=134 nonrefl=8 minw=13 fibers: 1:2581174 2:122 3:2 4:1

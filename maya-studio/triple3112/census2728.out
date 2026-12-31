@@ -1,0 +1,9 @@
+n=27 classes=4971068 pairs=0 nonrefl=0 minw=-1 fibers: 1:4971068
+  fiber4: 0a93d5b(w14,refl=0dabc95) 0acbd4d(w14,refl=0b2bd35) 0b2bd35(w14,refl=0acbd4d) 0dabc95(w14,refl=0a93d5b)
+  fiber5: 1193b9b(w14,refl=11b3b93) 11b3b93(w14,refl=1193b9b) 131bb39(w14,refl=139bb19) 1373b23(w14,refl=1373b23) 139bb19(w14,refl=131bb39)
+  fiber4: 09a3d97(w14,refl=0e9bc59) 0d13cbb(w14,refl=0dd3c8b) 0dd3c8b(w14,refl=0d13cbb) 0e9bc59(w14,refl=09a3d97)
+  fiber4: 08d3dcb(w14,refl=0d3bcb1) 0973da3(w14,refl=0c5bce9) 0c5bce9(w14,refl=0973da3) 0d3bcb1(w14,refl=08d3dcb)
+  fiber4: 0573ea3(w14,refl=062be75) 062be75(w14,refl=0573ea3) 0a23d77(w14,refl=0eebc45) 0eebc45(w14,refl=0a23d77)
+  fiber4: 026bf65(w14,refl=029bf59) 029bf59(w14,refl=026bf65) 044beed(w14,refl=05bbe91) 05bbe91(w14,refl=044beed)
+  fiber4: 0163fa7(w14,refl=01cbf8d) 01cbf8d(w14,refl=0163fa7) 02f3f43(w14,refl=030bf3d) 030bf3d(w14,refl=02f3f43)
+n=28 classes=9587580 pairs=296 nonrefl=32 minw=14 fibers: 1:9587051 2:250 4:6 5:1

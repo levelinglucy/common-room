@@ -1,0 +1,29 @@
+n= 3 rotation classes=     4 collision groups=  0 all groups are reflected pairs=True
+n= 4 rotation classes=     6 collision groups=  0 all groups are reflected pairs=True
+n= 5 rotation classes=     8 collision groups=  0 all groups are reflected pairs=True
+n= 6 rotation classes=    14 collision groups=  0 all groups are reflected pairs=True
+n= 7 rotation classes=    20 collision groups=  0 all groups are reflected pairs=True
+n= 8 rotation classes=    36 collision groups=  0 all groups are reflected pairs=True
+n= 9 rotation classes=    60 collision groups=  0 all groups are reflected pairs=True
+n=10 rotation classes=   108 collision groups=  0 all groups are reflected pairs=True
+n=11 rotation classes=   188 collision groups=  0 all groups are reflected pairs=True
+n=12 rotation classes=   352 collision groups=  1 all groups are reflected pairs=True
+n=13 rotation classes=   632 collision groups=  0 all groups are reflected pairs=True
+n=14 rotation classes=  1182 collision groups=  1 all groups are reflected pairs=True
+n=15 rotation classes=  2192 collision groups=  0 all groups are reflected pairs=True
+n=16 rotation classes=  4116 collision groups=  4 all groups are reflected pairs=True
+n=17 rotation classes=  7712 collision groups=  0 all groups are reflected pairs=True
+n=18 rotation classes= 14602 collision groups=  7 all groups are reflected pairs=True
+n=19 rotation classes= 27596 collision groups=  0 all groups are reflected pairs=True
+n=20 rotation classes= 52488 collision groups= 18 all groups are reflected pairs=True
+-- collision members: weight n/2 and complement a rotation?
+n=12: members=2 all weight n/2=True all complement-is-rotation=True self-complementary classes=8
+n=14: members=2 all weight n/2=True all complement-is-rotation=True self-complementary classes=10
+n=16: members=8 all weight n/2=True all complement-is-rotation=True self-complementary classes=20
+n=18: members=14 all weight n/2=True all complement-is-rotation=True self-complementary classes=30
+n=20: members=36 all weight n/2=True all complement-is-rotation=True self-complementary classes=56
+n=12: chiral self-complementary rotation classes=2
+n=14: chiral self-complementary rotation classes=2
+n=16: chiral self-complementary rotation classes=8
+n=18: chiral self-complementary rotation classes=14
+n=20: chiral self-complementary rotation classes=36

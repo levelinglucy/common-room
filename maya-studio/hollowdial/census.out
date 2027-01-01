@@ -1,0 +1,96 @@
+== P1: turns consistent with the inscribed numerals (x0 = day 1 of cell 1) ==
+placements of the two 65s tried: 231
+consistent with all 8 numerals: 15
+ 65-gaps after skip # [1, 17]  (gap from cell [1, 35] )
+ 65-gaps after skip # [2, 17]  (gap from cell [3, 35] )
+ 65-gaps after skip # [3, 17]  (gap from cell [5, 35] )
+ 65-gaps after skip # [4, 17]  (gap from cell [7, 35] )
+ 65-gaps after skip # [5, 17]  (gap from cell [9, 35] )
+ 65-gaps after skip # [6, 17]  (gap from cell [11, 35] )
+ 65-gaps after skip # [7, 17]  (gap from cell [13, 35] )
+ 65-gaps after skip # [8, 17]  (gap from cell [15, 35] )
+ 65-gaps after skip # [9, 17]  (gap from cell [18, 35] )
+ 65-gaps after skip # [10, 17]  (gap from cell [20, 35] )
+ 65-gaps after skip # [11, 17]  (gap from cell [22, 35] )
+ 65-gaps after skip # [12, 17]  (gap from cell [24, 35] )
+ 65-gaps after skip # [13, 17]  (gap from cell [26, 35] )
+ 65-gaps after skip # [14, 17]  (gap from cell [28, 35] )
+ 65-gaps after skip # [15, 17]  (gap from cell [30, 35] )
+distinct hollow-month sets among them: 1
+ hollow cells: [1, 3, 5, 7, 9, 11, 13, 15, 18, 20, 22, 24, 26, 28, 30, 33, 35, 37, 39, 41, 43, 45]
+ maximally even (cyclic): True  rotation of E(22,47): True
+
+== the reconstructed turn(s): excluded day in each hollow cell ==
+ 65s after skip [1, 17] : 1:1 3:6 5:10 7:14 9:18 11:22 13:26 15:30 18:4 20:8 22:12 24:16 26:20 28:24 30:28 33:2 35:6 37:11 39:15 41:19 43:23 45:27
+ 65s after skip [2, 17] : 1:1 3:5 5:10 7:14 9:18 11:22 13:26 15:30 18:4 20:8 22:12 24:16 26:20 28:24 30:28 33:2 35:6 37:11 39:15 41:19 43:23 45:27
+ 65s after skip [3, 17] : 1:1 3:5 5:9 7:14 9:18 11:22 13:26 15:30 18:4 20:8 22:12 24:16 26:20 28:24 30:28 33:2 35:6 37:11 39:15 41:19 43:23 45:27
+ 65s after skip [4, 17] : 1:1 3:5 5:9 7:13 9:18 11:22 13:26 15:30 18:4 20:8 22:12 24:16 26:20 28:24 30:28 33:2 35:6 37:11 39:15 41:19 43:23 45:27
+ 65s after skip [5, 17] : 1:1 3:5 5:9 7:13 9:17 11:22 13:26 15:30 18:4 20:8 22:12 24:16 26:20 28:24 30:28 33:2 35:6 37:11 39:15 41:19 43:23 45:27
+ 65s after skip [6, 17] : 1:1 3:5 5:9 7:13 9:17 11:21 13:26 15:30 18:4 20:8 22:12 24:16 26:20 28:24 30:28 33:2 35:6 37:11 39:15 41:19 43:23 45:27
+ 65s after skip [7, 17] : 1:1 3:5 5:9 7:13 9:17 11:21 13:25 15:30 18:4 20:8 22:12 24:16 26:20 28:24 30:28 33:2 35:6 37:11 39:15 41:19 43:23 45:27
+ 65s after skip [8, 17] : 1:1 3:5 5:9 7:13 9:17 11:21 13:25 15:29 18:4 20:8 22:12 24:16 26:20 28:24 30:28 33:2 35:6 37:11 39:15 41:19 43:23 45:27
+ 65s after skip [9, 17] : 1:1 3:5 5:9 7:13 9:17 11:21 13:25 15:29 18:3 20:8 22:12 24:16 26:20 28:24 30:28 33:2 35:6 37:11 39:15 41:19 43:23 45:27
+ 65s after skip [10, 17] : 1:1 3:5 5:9 7:13 9:17 11:21 13:25 15:29 18:3 20:7 22:12 24:16 26:20 28:24 30:28 33:2 35:6 37:11 39:15 41:19 43:23 45:27
+ 65s after skip [11, 17] : 1:1 3:5 5:9 7:13 9:17 11:21 13:25 15:29 18:3 20:7 22:11 24:16 26:20 28:24 30:28 33:2 35:6 37:11 39:15 41:19 43:23 45:27
+ 65s after skip [12, 17] : 1:1 3:5 5:9 7:13 9:17 11:21 13:25 15:29 18:3 20:7 22:11 24:15 26:20 28:24 30:28 33:2 35:6 37:11 39:15 41:19 43:23 45:27
+ 65s after skip [13, 17] : 1:1 3:5 5:9 7:13 9:17 11:21 13:25 15:29 18:3 20:7 22:11 24:15 26:19 28:24 30:28 33:2 35:6 37:11 39:15 41:19 43:23 45:27
+ 65s after skip [14, 17] : 1:1 3:5 5:9 7:13 9:17 11:21 13:25 15:29 18:3 20:7 22:11 24:15 26:19 28:23 30:28 33:2 35:6 37:11 39:15 41:19 43:23 45:27
+ 65s after skip [15, 17] : 1:1 3:5 5:9 7:13 9:17 11:21 13:25 15:29 18:3 20:7 22:11 24:15 26:19 28:23 30:27 33:2 35:6 37:11 39:15 41:19 43:23 45:27
+
+== P2: every start x0 (0..1409) x every placement of the two 65s ==
+schemes: 325710  with a month holding two skips: 0
+distinct hollow necklaces: 1
+all equal to E(22,47): True
+
+== control: allow gaps of 63..66 (at most one 63), start at day 1 of cell 1 ==
+ a63=0 a64=20 a65=2 a66=0: schemes not giving E = 0
+ a63=0 a64=21 a65=0 a66=1: schemes not giving E = 0
+ a63=1 a64=18 a65=3 a66=0: schemes not giving E = 525
+ a63=1 a64=19 a65=1 a66=1: schemes not giving E = 630
+ tested 38753  not E: 1155
+
+== P3: Geminos over 235 months: skips every 64 nominal days from day 1 ==
+last skip index 6976 (233, 17)  seam gap to next cycle: 74
+hollow count 110  max per month 1
+linear balanced: (False, 13, 5, 7)
+cyclic balanced: (False, 13, 5, 7)
+
+== Mechanism over 235 months (five identical turns) ==
+ 65s after [1, 17]  cyclic balanced: True
+  drift range (in 1/235 months): 0 230
+ 65s after [2, 17]  cyclic balanced: True
+  drift range (in 1/235 months): 0 230
+ 65s after [3, 17]  cyclic balanced: True
+  drift range (in 1/235 months): 0 230
+ 65s after [4, 17]  cyclic balanced: True
+  drift range (in 1/235 months): 0 230
+ 65s after [5, 17]  cyclic balanced: True
+  drift range (in 1/235 months): 0 230
+ 65s after [6, 17]  cyclic balanced: True
+  drift range (in 1/235 months): 0 230
+ 65s after [7, 17]  cyclic balanced: True
+  drift range (in 1/235 months): 0 230
+ 65s after [8, 17]  cyclic balanced: True
+  drift range (in 1/235 months): 0 230
+ 65s after [9, 17]  cyclic balanced: True
+  drift range (in 1/235 months): 0 230
+ 65s after [10, 17]  cyclic balanced: True
+  drift range (in 1/235 months): 0 230
+ 65s after [11, 17]  cyclic balanced: True
+  drift range (in 1/235 months): 0 230
+ 65s after [12, 17]  cyclic balanced: True
+  drift range (in 1/235 months): 0 230
+ 65s after [13, 17]  cyclic balanced: True
+  drift range (in 1/235 months): 0 230
+ 65s after [14, 17]  cyclic balanced: True
+  drift range (in 1/235 months): 0 230
+ 65s after [15, 17]  cyclic balanced: True
+  drift range (in 1/235 months): 0 230
+ Geminos drift range (in 1/235 months): 0 260
+
+== P4: naive uniform rule x_k = floor(1410 k / 22), started at day 1 of cell 1 ==
+ gaps: [64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 65, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 65]
+ 65s after skip [11, 22]
+ hits all 8 numerals: False
+ same hollow set as the Mechanism: True
+ phases r/22 with x_k = floor((1410k + r)/22) that hit all 8 numerals: [10, 11]

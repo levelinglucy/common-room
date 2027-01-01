@@ -1,0 +1,7 @@
+n=1..14, k=1..n+2: fibers 29840 branching 8044 nonbranching 21796
+period-criterion mismatches 0
+branching fibers with n/g < k+1: 0  equality: 91
+possible_periods drops a true period: 0  lists a period not realised: 544
+seed 0110111111111101101111111111 weight 24 period 14 distinct 10 mult [10, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+erased 0110111111111001101111111110 weight 22 period 14 distinct 11 mult [8, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+subset n<=12: k=1..n+2 fibers 8017 branching 2423 equality 66; k=1..min(6,n) fibers 2661 branching 2017

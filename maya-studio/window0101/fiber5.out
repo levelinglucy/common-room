@@ -1,0 +1,18 @@
+(0, 1, 2, 6) [1, 2, 1, 1, 0]
+(0, 1, 2, 10) [0, 1, 2, 1, 1]
+(0, 1, 4, 6) [2, 1, 0, 1, 1]
+(0, 1, 2, 7) [0, 0, 0, 1, 0]
+(0, 1, 2, 3) [0, 0, 0, 0, 0]
+window 1 distinct histograms 1 distinct windows in A 2
+window 2 distinct histograms 1 distinct windows in A 4
+window 3 distinct histograms 1 distinct windows in A 8
+window 4 distinct histograms 1 distinct windows in A 12
+window 5 distinct histograms 1 distinct windows in A 20
+window 6 distinct histograms 1 distinct windows in A 28
+window 7 distinct histograms 5 distinct windows in A 28
+window 8 distinct histograms 5 distinct windows in A 28
+vertices 20 doubles 8
+cycle counts [(1, 45), (2, 100), (3, 79), (4, 28), (5, 4)] one-cycle words 45
+triple classes among the words 41 sizes [5, 1, 1]
+distinct 7-window histograms 45
+control same 6-hist True lag-8 pairs 9 vs A 10

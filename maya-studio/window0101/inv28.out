@@ -1,0 +1,28 @@
+labelled accepted 7633752, necklaces 272634 (rem 0)
+doubles  all  w14
+ 0     2480     1520
+ 1     5696     2544
+ 2    21524    10068
+ 3    39524    13412
+ 4    68979    19927
+ 5    67322    14406
+ 6    48106     8256
+ 7    15204     2198
+ 8     3415      285
+ 9      384        0
+inventories 100983, ambiguous 58792, unambiguous 42191, max fiber 64
+doubles  inventories  maxfiber  maxfiber_w14
+ 0     2480      1      1
+ 1     5696      1      1
+ 2    17396      2      2
+ 3    24112      4      4
+ 4    26660      8      8
+ 5    16382     12     12
+ 6     6853     22     22
+ 7     1252     38     28
+ 8      142     64     64
+ 9       10     48      0
+max inventory 0513410f318359fe weight 11
+max inventory 134f10da5b08f2c8 weight 14
+max inventory 7f9ac18cf082c8a0 weight 17
+maximising inventories 3

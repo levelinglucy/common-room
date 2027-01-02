@@ -1,0 +1,38 @@
+k 1 chiral necklaces 0 []
+k 2 chiral necklaces 0 []
+k 3 chiral necklaces 0 []
+k 4 chiral necklaces 0 []
+k 5 chiral necklaces 0 []
+k 6 chiral necklaces 2 ['001011', '001101']
+k 7 chiral necklaces 4 ['0001011', '0001101', '0010111']
+k 8 chiral necklaces 12 ['00001011', '00001101', '00010011']
+001011 ['0001', '0011', '0011', '0011', '0101', '0111'] ['0001', '0011', '0011', '0011', '0101', '0111']
+001101 ['0001', '0011', '0011', '0011', '0101', '0111'] ['0001', '0011', '0011', '0011', '0101', '0111']
+n=3 bracelets=4 first k dihedral separates=1 (stays from there: True) first k rot-multiset separates=1
+    1:4/4 2:4/4 3:4/4
+n=4 bracelets=6 first k dihedral separates=2 (stays from there: False) first k rot-multiset separates=2
+    1:5/5 2:6/6 3:5/5 4:6/6
+n=5 bracelets=8 first k dihedral separates=2 (stays from there: True) first k rot-multiset separates=2
+    1:6/6 2:8/8 3:8/8 4:8/8 5:8/8
+n=6 bracelets=13 first k dihedral separates=4 (stays from there: True) first k rot-multiset separates=4
+    1:7/7 2:11/11 3:12/12 4:13/13 5:13/13 6:13/13
+n=7 bracelets=18 first k dihedral separates=4 (stays from there: True) first k rot-multiset separates=4
+    1:8/8 2:14/14 3:16/16 4:18/18 5:18/18 6:18/18 7:18/18
+n=8 bracelets=30 first k dihedral separates=7 (stays from there: True) first k rot-multiset separates=7
+    1:9/9 2:18/18 3:23/23 4:29/29 5:29/29 6:28/28 7:30/30 8:30/30
+n=9 bracelets=46 first k dihedral separates=5 (stays from there: True) first k rot-multiset separates=5
+    1:10/10 2:22/22 3:32/32 4:44/44 5:46/46 6:46/46 7:46/46 8:46/46 9:46/46
+n=10 bracelets=78 first k dihedral separates=6 (stays from there: True) first k rot-multiset separates=6
+    1:11/11 2:27/27 3:42/42 4:67/67 5:76/76 6:78/78 7:78/78 8:78/78 9:78/78 10:78/78
+n=11 bracelets=126 first k dihedral separates=5 (stays from there: True) first k rot-multiset separates=5
+    1:12/12 2:32/32 3:56/56 4:102/102 5:126/126 6:126/126 7:126/126 8:126/126 9:126/126 10:126/126 11:126/126
+n=12 bracelets=224 first k dihedral separates=8 (stays from there: False) first k rot-multiset separates=8
+    1:13/13 2:38/38 3:73/73 4:151/151 5:210/210 6:217/221 7:223/223 8:224/224 9:221/221 10:224/224 11:224/224 12:224/224
+n=13 bracelets=380 first k dihedral separates=7 (stays from there: True) first k rot-multiset separates=7
+    1:14/14 2:44/44 3:92/92 4:222/222 5:342/342 6:378/378 7:380/380 8:380/380 9:380/380 10:380/380 11:380/380 12:380/380 13:380/380
+n=14 bracelets=687 first k dihedral separates=8 (stays from there: True) first k rot-multiset separates=8
+    1:15/15 2:51/51 3:116/116 4:318/318 5:562/562 6:659/672 7:686/686 8:687/687 9:687/687 10:687/687 11:687/687 12:687/687 13:687/687 14:687/687
+n=15 bracelets=1224 first k dihedral separates=7 (stays from there: True) first k rot-multiset separates=7
+    1:16/16 2:58/58 3:144/144 4:450/450 5:914/914 6:1134/1180 7:1224/1224 8:1224/1224 9:1224/1224 10:1224/1224 11:1224/1224 12:1224/1224 13:1224/1224 14:1224/1224 15:1224/1224
+n=16 bracelets=2250 first k dihedral separates=11 (stays from there: False) first k rot-multiset separates=11
+    1:17/17 2:66/66 3:175/175 4:623/623 5:1456/1456 6:1960/2082 7:2211/2233 8:2234/2242 9:2249/2249 10:2248/2248 11:2250/2250 12:2244/2244 13:2250/2250 14:2250/2250 15:2250/2250 16:2250/2250
